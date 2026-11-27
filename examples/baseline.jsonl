@@ -1,0 +1,6 @@
+{"id":"req-1","status":"ok","start_us":0,"first_token_us":160000,"end_us":340000,"output_tokens":10}
+{"id":"req-2","status":"ok","start_us":100000,"first_token_us":290000,"end_us":506000,"output_tokens":10}
+{"id":"req-3","status":"ok","start_us":250000,"first_token_us":480000,"end_us":720000,"output_tokens":9}
+{"id":"req-4","status":"ok","start_us":400000,"first_token_us":600000,"end_us":610000,"output_tokens":1}
+{"id":"req-5","status":"ok","start_us":650000,"first_token_us":850000,"end_us":1150000,"output_tokens":11}
+{"id":"req-6","status":"ok","start_us":800000,"first_token_us":970000,"end_us":1170000,"output_tokens":11}
